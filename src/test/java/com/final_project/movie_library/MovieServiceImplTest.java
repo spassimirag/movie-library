@@ -1,7 +1,9 @@
-package com.final_project.movie_library.services;
+package com.final_project.movie_library;
 
 import com.final_project.movie_library.models.Movie;
 import com.final_project.movie_library.repositories.MovieRepository;
+import com.final_project.movie_library.services.MovieServiceImpl;
+import com.final_project.movie_library.services.RatingEnrichmentService;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

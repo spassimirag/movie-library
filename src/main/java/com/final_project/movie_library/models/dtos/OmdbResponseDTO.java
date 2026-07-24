@@ -10,7 +10,7 @@ public class OmdbResponseDTO {
     private String imdbRating;
 
     @JsonProperty("Response")
-    private String response;     // OMDb returns "True"/"False" as a string
+    private String response;
 
 
     public String getTitle() {

@@ -2,7 +2,6 @@ package com.final_project.movie_library.repositories;
 
 import com.final_project.movie_library.exceptions.ResourceNotFoundException;
 import com.final_project.movie_library.models.Movie;
-import jakarta.persistence.EntityNotFoundException;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.hibernate.query.Query;
