@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
 import java.util.HashMap;
 import java.util.Map;
 
-@RestControllerAdvice("com.final_project.movie_lirary.controllers")
+@RestControllerAdvice("com.final_project.movie_library.controllers")
 public class GlobalRestExceptionHandler {
 
     public static final String UNEXPECTED_ERROR_MESSAGE = "An unexpected error occurred on the server.";
