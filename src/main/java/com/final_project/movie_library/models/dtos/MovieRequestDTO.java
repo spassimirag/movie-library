@@ -3,10 +3,13 @@ package com.final_project.movie_library.models.dtos;
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
 
 public class MovieRequestDTO {
 
     @NotBlank(message = "Title is required")
+    @Size(min = 5, message = "Title must be at least 5 symbols")
+    @Size(max = 255, message = "Title must be no longer than 255 symbols")
     private String title;
 
     private String director;
